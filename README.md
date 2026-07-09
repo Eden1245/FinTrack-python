@@ -1,2 +1,36 @@
-# FinTrack-python
-A Python fintech project that analyzes business revenue, costs, taxes, and profits. Built step by step from Version 1 to a polished final application.
+# FinTrack 
+
+## About
+
+FinTrack is my first FinTech project built using Python.
+
+I created this project to practice programming and explore how technology can be used to solve simple financial problems.
+
+The project focuses on analyzing basic business information like income, costs, taxes, and profit. I will continue improving it by creating new versions as I learn more.
+
+---
+
+## Versions
+
+FinTrack is developed step by step, with each version adding improvements and new ideas.
+
+Current version:
+- Version 1.0 - Basic financial calculations and profit analysis
+
+---
+
+## Built With
+
+- Python 🐍
+
+Concepts practiced:
+- User input
+- Variables
+- Calculations
+- Basic programming logic
+
+---
+
+## Created By
+
+Eden Tesfaye
