@@ -1,3 +1,10 @@
+def get_number(message):
+    while True:
+        try:
+            value = float(input(message))
+            return value
+        except ValueError:
+            print("Invalid input! please enter a number.")
 print(" ----------------------------------------------------")
 print(" | ~~ WELCOME TO YOUR BUSINESS PROFIT CALCULATOR ~~ |")
 print(" ----------------------------------------------------")
@@ -7,10 +14,10 @@ print("Hello" + user_name )
  
 # Business info inputs
 print("please enter the following Business Informations correctly:-")
-sppt = float(input("Enter selling price per item:\n"))
-mcpt = float(input("Enter material cost per item: \n"))
-qs = float(input("Enter quantity sold: \n"))
-tp = float(input("Enter tax percentage: \n"))
+sppt = get_number("Enter selling price per item:\n")
+mcpt =get_number("Enter material cost per item: \n")
+qs = get_number("Enter quantity sold: \n")
+tp = get_number("Enter tax percentage: \n")
 
 # calculations
 revenue = sppt * qs
