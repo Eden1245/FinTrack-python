@@ -9,9 +9,7 @@ print(" ----------------------------------------------------")
 print(" | ~~ WELCOME TO YOUR BUSINESS PROFIT CALCULATOR ~~ |")
 print(" ----------------------------------------------------")
 print("Let's begin!")
-user_name = str(input("Enter your name: \n"))
-print("Hello " + user_name ) 
- 
+
 # Business info inputs
 print("please enter the following Business Informations correctly:-")
 sppt = get_number("Enter selling price per item:\n")
