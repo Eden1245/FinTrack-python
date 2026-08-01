@@ -12,14 +12,14 @@ print("Let's begin!")
 
 # Business info inputs
 print("please enter the following Business Informations correctly:-")
-sppt = get_number("Enter selling price per item:\n")
-mcpt =get_number("Enter material cost per item: \n")
+sppi = get_number("Enter selling price per item:\n")
+mcpi =get_number("Enter material cost per item: \n")
 qs = get_number("Enter quantity sold: \n")
 tp = get_number("Enter tax percentage: \n")
 
 # calculations
-revenue = sppt * qs
-material_cost = mcpt * qs
+revenue = sppi * qs
+material_cost = mcpi * qs
 gross_profit = revenue - material_cost
 tax = gross_profit * (tp / 100)
 net_profit = gross_profit - tax
