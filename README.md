@@ -17,7 +17,8 @@ FinTrack is developed step by step, with each version adding improvements and ne
 Current version:
 - Version 1.0 - Basic financial calculations and profit analysis
 - Version 1.1 - Added language selection(English, Amharic, Spanish)
-- Version 1.2 -  Improved input validation, multilingual yes/no responses, cleaner output formatting, and better user experience
+- Version 1.2 - Improved input validation, multilingual yes/no responses, cleaner output formatting, and better user experience
+- Version 1.3 - Reorganized the code into functions for better readability and easier future updates.
 
 ---
 
